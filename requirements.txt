@@ -1,0 +1,10 @@
+# LSC to DDS/JPG Converter - Dependencies
+
+# GUI Framework (modern tkinter)
+customtkinter>=5.2.0
+
+# Image processing
+Pillow>=10.0.0
+
+# For packaging (optional)
+pyinstaller>=6.0.0
